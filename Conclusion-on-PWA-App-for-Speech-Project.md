@@ -12,7 +12,7 @@ Due to limited feature, there is a high risk of
 
 I would suggest having a native Android/iOS app as the primary solution for the Speech project and building a website with PWA features which will improve the user experience of the website on browsers and Mobile devices. It will also help us in analyzing the different challenges/advantages of PWA when used in the production environment.
 
-I also discussed the Speech project requirements with community developers friends who suggested the same to not rely only on PWA and build native apps as well.
+I also discussed the Speech project requirements with community developers friends who have been working with PWA and they suggested the same to not rely only on PWA and build native apps as well.
 
 ## Additional resources:
 * [ Best Practices for Using IndexedDB](https://developers.google.com/web/fundamentals/instant-and-offline/web-storage/indexeddb-best-practices)
