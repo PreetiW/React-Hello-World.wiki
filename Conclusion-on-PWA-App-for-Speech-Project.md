@@ -1,6 +1,6 @@
 # Conclusion/Suggestions
 
-As per the spike I did to understand more about PWA and different features of it I would suggest that it is a high risk to have only PWA app as a primary solution for Speech due to f
+As per the spike I did to understand more about PWA and different features of it I would suggest that it is a high risk to have only PWA app as a primary solution for Speech due to:
 * Maintaining Code and Testing across all devices as many features are not supported in iOS such as background sync, push notifications
 For detailed article [Check Here](https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7)
 
