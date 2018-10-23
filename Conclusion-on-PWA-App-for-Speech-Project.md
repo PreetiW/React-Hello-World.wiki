@@ -14,4 +14,3 @@ I would suggest having a native Android/iOS app as the primary solution for the 
 
 ## Additional resources:
 * [ Best Practices for Using IndexedDB](https://developers.google.com/web/fundamentals/instant-and-offline/web-storage/indexeddb-best-practices)
-* 
